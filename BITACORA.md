@@ -1,6 +1,6 @@
 # Bitácora - Mi primera aplicación Angular
 
-Nombre:
+Nombre: Juan David Molineros
 Tutorial: Your first Angular app (https://angular.dev/tutorials/first-app)
 Versión de Angular: 22.3
 Servidor de datos: json-server 0.17.4
